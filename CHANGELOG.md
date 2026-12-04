@@ -1,3 +1,7 @@
+## Unreleased
+
+- Require Dart 3.0 or later.
+
 ## 3.0.6
 Bug fixes and performance improvements
 
